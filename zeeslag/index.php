@@ -1,6 +1,19 @@
-<?php 
+<?php
 
 require_once __DIR__ . '/database.php';
-echo "hallo Yoran";
-var_dump(isset($pdo));
+require_once __DIR__ . '/session.php';
+
 ?>
+
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/app.js" defer></script>
+    <title>Zeeslag</title>
+</head>
+<body>
+    <button type="button" onclick="setSpelerNaam()">TEST API</button>
+</body>
+</html>
