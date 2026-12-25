@@ -38,9 +38,9 @@ foreach($migratieBestanden as $bestand){
         $pdo ->exec($sql);
         $insertStatement = $pdo->prepare("INSERT INTO schema_migrations (filename) VALUES (?)");
         $insertStatement->execute([$bestandsnaam]);
+        echo "Migratie $bestandsnaam succesvol uitgevoerd.\n";
     } else {
         echo "Migratie $bestandsnaam is al uitgevoerd. \n";
     }
 }
-
-?>
+echo "\nAlle migraties verwerkt.\n";
