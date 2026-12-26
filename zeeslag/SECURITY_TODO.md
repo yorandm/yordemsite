@@ -19,6 +19,8 @@ Referentiekaders:
 - [ ] Veilige foutmeldingen in productie
 - [ ] Migratie- en testbestanden afschermen
 - [ ] Afstemming met de DPO voor gebruik op school
+- [ ] Veilige JSON-foutafhandeling bij databaseproblemen.
+- [ ] Controleren of de speler uit de sessie nog bestaat in de database.
 
 ## P1 – Verdere uitwerking
 - [ ] Geautomatiseerde databasetests

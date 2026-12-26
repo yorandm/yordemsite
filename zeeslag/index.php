@@ -14,6 +14,8 @@ require_once __DIR__ . '/session.php';
     <title>Zeeslag</title>
 </head>
 <body>
-    <button type="button" onclick="setSpelerNaam()">TEST API</button>
+    <input type="text" id="spelerNaam" placeholder="Voer je naam in">
+    <button type="button" onclick="setSpelerNaam(document.getElementById('spelerNaam').value)">Stel Speler Naam In</button>
+    
 </body>
 </html>

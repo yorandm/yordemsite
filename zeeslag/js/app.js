@@ -7,7 +7,7 @@ async function setSpelerNaam($naam){
             'Content-Type': 'application/json'
         },
         body:  JSON.stringify({
-                naam: "Yoran"
+                naam: $naam
             })
         }
     );
