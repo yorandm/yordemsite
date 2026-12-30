@@ -21,11 +21,15 @@ Referentiekaders:
 - [ ] Afstemming met de DPO voor gebruik op school
 - [ ] Veilige JSON-foutafhandeling bij databaseproblemen.
 - [ ] Controleren of de speler uit de sessie nog bestaat in de database.
+- [ ] Gelijktijdige requests bij het aanmaken van actieve spellen transactioneel beveiligen. 
+- [ ] CSRF-bescherming toevoegen.
+- [ ] Technische foutmeldingen in productie uitschakelen en logging controleren.
 
 ## P1 – Verdere uitwerking
 - [ ] Geautomatiseerde databasetests
 - [ ] Verwijdering van deelnemers correct afhandelen
 - [ ] Gescheiden databaserechten voor applicatie en migraties
+- [ ] Rollback en retry bij spelcodebotsingen gericht testen.
 
 ## P2 – Verdieping
 - [ ] Uitgebreide ASVS-verificatie

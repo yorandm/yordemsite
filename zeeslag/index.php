@@ -1,6 +1,5 @@
 <?php
 
-require_once __DIR__ . '/database.php';
 require_once __DIR__ . '/session.php';
 
 ?>
@@ -16,6 +15,8 @@ require_once __DIR__ . '/session.php';
 <body>
     <input type="text" id="spelerNaam" placeholder="Voer je naam in">
     <button type="button" onclick="setSpelerNaam(document.getElementById('spelerNaam').value)">Stel Speler Naam In</button>
-    
+    <button type="button" onclick="testNieuwSpel()">
+    Nieuw spel aanmaken
+    </button>
 </body>
 </html>
